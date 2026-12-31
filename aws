@@ -1,8 +1,18 @@
-this is for testing 
-i hope this will work
-and i'll be adding som enew lnes
-typing mistakes 
+print("Hello, World\!")
+
+a \= 5  
+b \= 3  
+sum \= a \+ b  
+print("Sum:", sum)
+
+a \= 5  
+b \= 10  
+a, b \= b, a  
+print("a \=", a)  
+print("b \=", b)
+
+name \= input("Enter your name: ")  
+print("Hello,", name)
 
 
-just doing
 
